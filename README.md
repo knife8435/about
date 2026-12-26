@@ -21,6 +21,7 @@ when i'm not coding, you'll usually find me:
 ### misc/side projects
 - **[dict](https://github.com/knife8435/dict)** - dictionary with around 484k words that you can use for word games
 - **[sunbird-shenanigans](https://github.com/knife8435/sunbird-shenanigans)** - my collection of sunbird plugins ported from equicord
+- **[balatro-studio](https://github.com/knife8435/balatro-studio)** - easy to use vibe coded balatro save editor
 - *more projects coming in the future!*
 
 ---
