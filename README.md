@@ -16,7 +16,11 @@ when i'm not coding, you'll usually find me:
 ---
 
 ### current main project
-- **[sidestep](https://github.com/knife8435/sidestep)** — a smarter desktop pet that supports most ai harnesses, my main focus right now.
+- **[sidestep](https://github.com/knife8435/sidestep)** - a smarter desktop pet that supports most ai harnesses, my main focus right now.
+
+### misc/side projects
+- **[dict](https://github.com/knife8435/dict)** - dictionary with around 484k words that you can use for word games
+- **[sunbird-shenanigans](https://github.com/knife8435/sunbird-shenanigans)** - my collection of sunbird plugins ported from equicord
 - *more projects coming in the future!*
 
 ---
