@@ -16,7 +16,8 @@ when i'm not coding, you'll usually find me:
 ---
 
 ### current main project
-- **[sidestep](https://github.com/knife8435/sidestep)** — a smarter desktop pet that supports most ai harnesses, my main focus right now. *more projects coming in the future!*
+- **[sidestep](https://github.com/knife8435/sidestep)** — a smarter desktop pet that supports most ai harnesses, my main focus right now.
+- *more projects coming in the future!*
 
 ---
 
