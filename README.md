@@ -11,7 +11,7 @@ i enjoy developing software, mostly to solve my own personal needs. when i end u
 
 when i'm not coding, you'll usually find me:
 - listening to music
-- playing card games (huge **balatro** nerd, by the way)
+- playing card games (huge balatro nerd, by the way)
 
 ---
 
